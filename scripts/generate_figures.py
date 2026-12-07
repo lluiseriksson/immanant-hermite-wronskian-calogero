@@ -222,7 +222,7 @@ def make_fig3() -> None:
     # resolved across w = 2..16 by mechanism (shows the exact impact of Theorems 3 & 4 clearly without b>=1 dwarfing!).
     mask = ws >= 2
     w2 = ws[mask]
-    ax1.bar(w2, r2[mask], color="#ff7f0e", edgecolor="black", lw=0.45, label=r"Cycle #3 Thm 2: $r(\mu) \geq 2$ ($3$-cycle RG)")
+    ax1.bar(w2, r2[mask], color="#ff7f0e", edgecolor="black", lw=0.45, label=r"[7, Thm 2]: $r(\mu) \geq 2$ ($3$-cycle RG)")
     ax1.bar(w2, c2[mask], bottom=r2[mask], color="#9467bd", edgecolor="black", lw=0.45, label=r"Thm 3(a): $2$-column ($\mu_1=2$, Schur)")
     ax1.bar(w2, ka[mask], bottom=r2[mask] + c2[mask], color="#17becf", edgecolor="black", lw=0.45,
             label=r"Thm 3(b)–(c): Krein–Adler / $b_0 \geq a_0$ / $C_1 \geq 0$")
