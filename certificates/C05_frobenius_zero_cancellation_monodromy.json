@@ -1,0 +1,54 @@
+{
+  "certificate": "C05_frobenius_zero_cancellation_monodromy",
+  "verified": true,
+  "cases_d1_to_6": [
+    {
+      "d": 1,
+      "m_d": 1,
+      "alpha_dm1": "1",
+      "beta_dm1": "0",
+      "resonance_E_dm1_coeff": "1",
+      "matches_full_frobenius_sim": true
+    },
+    {
+      "d": 2,
+      "m_d": 3,
+      "alpha_dm1": "1/6",
+      "beta_dm1": "1/6",
+      "resonance_E_dm1_coeff": "1/3",
+      "matches_full_frobenius_sim": true
+    },
+    {
+      "d": 3,
+      "m_d": 6,
+      "alpha_dm1": "1/120",
+      "beta_dm1": "11/600",
+      "resonance_E_dm1_coeff": "2/75",
+      "matches_full_frobenius_sim": true
+    },
+    {
+      "d": 4,
+      "m_d": 10,
+      "alpha_dm1": "1/5040",
+      "beta_dm1": "5/7056",
+      "resonance_E_dm1_coeff": "2/2205",
+      "matches_full_frobenius_sim": true
+    },
+    {
+      "d": 5,
+      "m_d": 15,
+      "alpha_dm1": "1/362880",
+      "beta_dm1": "107/7620480",
+      "resonance_E_dm1_coeff": "1/59535",
+      "matches_full_frobenius_sim": true
+    },
+    {
+      "d": 6,
+      "m_d": 21,
+      "alpha_dm1": "1/39916800",
+      "beta_dm1": "223/1317254400",
+      "resonance_E_dm1_coeff": "1/5145525",
+      "matches_full_frobenius_sim": true
+    }
+  ]
+}

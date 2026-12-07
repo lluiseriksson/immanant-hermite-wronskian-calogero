@@ -1,0 +1,9 @@
+{
+  "certificate": "C08_schur_coprimality_two_column_veselov",
+  "verified": true,
+  "hermite_pairs_checked_le_25": 325,
+  "coprime_failures": 0,
+  "two_column_partitions_checked_w2_to_22": 121,
+  "two_column_nonzero_multiple_failures": 0,
+  "two_column_real_rooted_mismatches": 0
+}

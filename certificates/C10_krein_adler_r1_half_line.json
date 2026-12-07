@@ -1,0 +1,7 @@
+{
+  "certificate": "C10_krein_adler_r1_half_line",
+  "verified": true,
+  "r1_partitions_checked_w1_to_15": 249,
+  "killed_by_purely_imaginary_root": 176,
+  "half_line_admissible_survivors": 73
+}

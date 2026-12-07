@@ -1,0 +1,8 @@
+{
+  "certificate": "C15_alternating_column_gap_and_real_count",
+  "verified": true,
+  "r01_nonvertical_partitions_w2_to_16": 666,
+  "gap_violations": 0,
+  "zr_exceeds_lambda_violations": 0,
+  "zr_exact_equals_lambda_count": 666
+}

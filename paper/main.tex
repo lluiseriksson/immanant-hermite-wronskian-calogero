@@ -1,0 +1,268 @@
+\documentclass[10pt,a4paper]{article}
+
+\usepackage[margin=1.80cm,top=1.78cm,bottom=1.85cm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{xcolor}
+\usepackage[colorlinks=true,linkcolor=blue!65!black,citecolor=blue!65!black,urlcolor=blue!65!black]{hyperref}
+\usepackage{microtype}
+\usepackage{enumitem}
+
+\setlist{itemsep=1.5pt,topsep=3pt,parsep=0pt}
+\setlength{\parskip}{3pt}
+\setlength{\parindent}{0pt}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{lemma}[theorem]{Lemma}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\He}{\mathrm{He}}
+\newcommand{\Wr}{\mathrm{Wr}}
+
+\title{\vspace{-1.0cm}\textbf{Exact Immanant--Hermite Wronskian Duality, Weighted Calogero--Moser Convexity, and All-Weight Obstructions for Signed Immanant Matching Polynomials}}
+
+\author{Lluis Eriksson\thanks{Independent Researcher, \"Ostersund, Sweden. Contact: \texttt{editor@airr.science}. Prepared under \texttt{AIRR-FOUNDER-1.0} with autonomous discovery, Lean 4.36.0 formalization, and exact-$\mathbb{Q}$ verification assistance from Google Antigravity. Code/Lean/data: MIT; manuscript/figures: CC-BY-4.0.}}
+
+\date{December 7, 2026}
+
+\begin{document}
+\maketitle
+\vspace{-0.55cm}
+
+\begin{abstract}
+\noindent
+For a positively edge-weighted graph $G=(V,E,w)$ on $n$ vertices and a partition $\lambda\vdash n$, the signed-averaged immanant matching polynomial $\mu_G^\lambda(x)=\sum_{k=0}^{\lfloor n/2\rfloor}(-1)^k\gamma_k(\lambda)m_k(G)x^{n-2k}$, with $\gamma_k(\lambda)=(-1)^k\chi^\lambda(2^k 1^{n-2k})/f^\lambda$, is universally real-rooted for all staircase-plus-vertical-tail partitions $\lambda_{s,w}$ ($2$-core $\delta_s=(s,\dots,1)$, oriented $2$-quotient $((1^w),\emptyset)$) \cite{eriksson2026immanant}. Previous renormalization-group (RG) results \cite{eriksson2026rg2quotient,eriksson2026rg3cycle} reduced the entire large-$s$ asymptotic converse of Open Problem~8.1 of \cite{eriksson2026immanant} to a single complete-graph question (Open Problem~1 of \cite{eriksson2026rg3cycle}): proving that for every partition $\mu\vdash w$ with $2$-core $r(\mu)\in\{0,1\}$ and $\mu\neq(1^w)$, the complete-graph immanant matching polynomial $\mu_{K_w}^\mu(u)$ has a non-real root. Here we uncover an exact structural bridge connecting algebraic graph theory to integrable systems, monodromy-free Schr\"odinger operators, and Hermite irreducibility. First, via the Frobenius characteristic isomorphism applied to $\omega(\exp(u p_1+\frac{1}{2}p_2))=\exp(u p_1-\frac{1}{2}p_2)$ and the conjugate Jacobi--Trudi identity, we prove that for \emph{every} partition $\mu\vdash w$, $\frac{f^\mu}{w!}\mu_{K_w}^\mu(u) = \det_{1\le i,j\le m}(\He_{\mu'_i-i+j}(u)/(\mu'_i-i+j)!) = (\prod_{j=1}^m k_j!)^{-1}\Wr(\He_{k_1},\dots,\He_{k_m})(u)$ ($m=\mu_1$, $k_j=\mu'_{m+1-j}+j-1$) is identically a Wronskian of probabilists' Hermite polynomials (rational Painlev\'e~IV $\tau$-function), satisfying exact conjugation duality $\mu_{K_w}^{\mu'}(u)=i^{-w}\mu_{K_w}^\mu(iu)$ and the universal $2$-quotient reciprocal root-sum law $e_{v-1}/e_v = (|\alpha|-|\beta|)/(2r+1)$ for all $r\ge 0$. Second, using Crum's theorem and a self-contained zero-cancellation Frobenius positivity induction at $E^{d-1}$, we prove that every root $u_i$ of $\mu_{K_w}^\mu$ has triangular multiplicity $m_i=\binom{d_i+1}{2}$ and satisfies the weighted Calogero--Moser equilibrium $\frac{u_i}{2}=\sum_{j\neq i}\frac{4m_j}{(u_i-u_j)^3}$; strict convexity of $\mathcal{F}_m(u)=\frac{1}{4}\sum m_i u_i^2+\sum_{i<j}\frac{2m_i m_j}{(u_i-u_j)^2}$ on the Weyl chamber $\mathcal{W}_L$ coupled with strict content-minimum uniqueness of $C_1(\lambda_{r,v})=-v(2r+2v-1)$ proves that \emph{Real Veselov Simplicity} (simplicity of non-zero real roots of Hermite Wronskians) implies $\mu_{K_w}^\mu$ is real-rooted iff $\mu=\lambda_{r,v}$, thereby closing the entire all-$w$ large-$s$ converse of Open Problem~8.1 under Real Veselov Simplicity. Third, we resolve \emph{unconditionally} (zero unproved conjectures) three all-$w$ infinite families: (a) every $2$-column partition $\mu=(2^a,1^b)$ ($w\ge 2$) by proving Veselov's conjecture for all $m=2$ via Schur's irreducibility theorem for Hermite polynomials; (b) every non-double partition with empty $2$-core $r(\mu)=0$ ($w=2v\ge 2$, density $1-O(e^{-c\sqrt{w}})$) via conjugation duality and the Krein--Adler theorem; and (c) every partition with $|\beta|\ge|\alpha|$ or $C_1(\mu)\ge 0$ ($v\ge 1$), including every even-part double partition $(2b_1,2b_1,\dots,2b_t,2b_t)$. Fourth, exploiting the $\min(\mu_1,\ell(\mu))\le 4$ conjugate-determinant algorithm, we certify in exact zero-float $\mathbb{Q}$ across all $914$ partitions of $1\le w\le 16$ that $\mu_{K_w}^\mu$ is real-rooted iff $\mu=\lambda_{r,v}$ ($34/914$), every non-zero root is simple ($0$ exceptions), and all $17{,}328$ non-staircase oriented $2$-quotients of weight $w\le 16$ fail real-rootedness for all large $s$. All Frobenius positivity, Calogero--Moser Hessian convexity, content-minimum, reciprocal-sum, and Schur degree-separation arguments are mechanized in 30 constructive Lean 4.36.0 theorems (\texttt{-DwarningAsError=true}, \texttt{0 sorry}, \texttt{0 Classical.choice}) and certified by an AST-audited zero-float exact-$\mathbb{Q}$ suite (\texttt{C01}--\texttt{C16}, 79 \texttt{pytest} checks).
+\end{abstract}
+
+\section{Introduction and Main Results}
+
+Let $G=(V,E,w)$ be a positively edge-weighted simple graph on $n$ vertices and $\lambda\vdash n$ a partition with irreducible $S_n$-representation $V^\lambda$ of dimension $f^\lambda$. The \emph{signed-averaged immanant matching polynomial} \cite{eriksson2026immanant}
+\begin{equation}\label{eq:muG}
+\mu_G^\lambda(x) \;:=\; \sum_{k=0}^{\lfloor n/2\rfloor} (-1)^k \gamma_k(\lambda)\, m_k(G)\, x^{n-2k},
+\qquad \gamma_k(\lambda) \;:=\; (-1)^k \frac{\chi^\lambda(2^k 1^{n-2k})}{f^\lambda},
+\end{equation}
+generalizes the classical Heilmann--Lieb matching polynomial ($\lambda=(1^n)$) \cite{heilmann1972theory}. By the Szeg\H{o}--M\"obius reduction \cite{eriksson2026immanant,borcea2009lee}, $\mu_G^\lambda(x)$ is universally real-rooted over all positively edge-weighted $n$-vertex graphs $G$ if and only if $\mu_{M_{\lfloor n/2\rfloor}}^\lambda(x)=x^{n-2w}Q_\lambda(x^2)$ is real-rooted, where $\lambda=\lambda(s;\mu,\nu)\vdash n=c(s)+2w$ is the unique James--Kerber $2$-abacus decomposition \cite{james1981representation} with $2$-core staircase $\delta_s=(s,\dots,1)$ ($c(s):=\binom{s+1}{2}$) and oriented $2$-quotient $(\mu,\nu)$ ($|\mu|=a, |\nu|=b, a+b=w$). Open Problem~8.1 of \cite{eriksson2026immanant} asks whether the staircase-plus-vertical-tail family $\lambda_{s,w}:=\lambda(s;(1^w),\emptyset)$ is the \emph{only} universally real-rooted family for all $n\ge 1$.
+
+In \cite{eriksson2026rg2quotient,eriksson2026rg3cycle}, a three-scale renormalization-group (RG) hierarchy as $s\to\infty$ for fixed $(\mu,\nu)$ established:
+\begin{enumerate}[label=(\roman*)]
+\item \emph{Scale~1 ($O(s^{-1})$):} For every $b=|\nu|\ge 1$ and every $s\ge 4w^2\cdot 9^w$, Rouch\'e's theorem forces $b$ roots of $Q_{\lambda(s;\mu,\nu)}$ in $\operatorname{Re}(z)<0$, unconditionally disproving real-rootedness \cite{eriksson2026rg3cycle}.
+\item \emph{Scale~2 ($O(s^{-3/2})$):} For $b=0$, zooming at $z=\frac{4}{s}+\frac{4u}{s^{3/2}}$ recovers identically the complete-graph immanant matching polynomial $\mu_{K_w}^\mu(u) = \sum_{d=0}^{\lfloor w/2\rfloor} \frac{w!}{2^d d!(w-2d)!}\frac{\chi^\mu(2^d 1^{w-2d})}{f^\mu}u^{w-2d}$ \cite{eriksson2026rg2quotient}.
+\item \emph{Scale~3 ($O(s^{-5/3})$):} Whenever $\mu$ has $2$-core $\delta_r$ with $r\ge 2$, zooming at $z=\frac{4}{s}+\frac{4\xi}{s^{5/3}}$ yields a universal $2$-quotient-invariant $3$-cycle limit $\Psi_{\delta_r}^{(3)}(\xi)=\xi^{c(r)}-C_2(\delta_r)\xi^{c(r)-3}+\dots$ with non-real $\mathbb{Z}_3$-symmetric root orbits, unconditionally disproving real-rootedness of $\lambda(s;\mu,\nu)$ for all sufficiently large $s$ \cite{eriksson2026rg3cycle}.
+\end{enumerate}
+Consequently, the \emph{entire} large-$s$ asymptotic converse of Open Problem~8.1 for every weight $w\ge 1$ is reduced to Open Problem~1 of \cite{eriksson2026rg3cycle}: proving that $\mu_{K_w}^\mu(u)$ has at least one non-real root whenever $\mu\vdash w$ has $2$-core $r(\mu)\in\{0,1\}$ and $\mu\neq(1^w)$.
+
+In this paper, we show that $\mu_{K_w}^\mu(u)$ is \emph{identically} a Hermite Wronskian (rational Painlev\'e~IV polynomial) \cite{felder2012zeros,oblomkov1999monodromy}, unlocking a four-way synthesis of symmetric functions, monodromy-free Schr\"odinger operators, weighted Calogero--Moser convexity, and Schur's irreducibility theorem. Throughout, let $\He_n(u):=\sum_{k=0}^{\lfloor n/2\rfloor}(-1)^k\frac{n!}{2^k k!(n-2k)!}u^{n-2k}$ denote the monic probabilists' Hermite polynomial, $H_\tau(u)$ the monic Hermite Wronskian indexed by $\tau$, and $C_1(\tau):=\sum_{(i,j)\in\tau}(j-i)$ the first content moment.
+
+\begin{theorem}[Exact Immanant--Hermite Wronskian Duality and Universal Reciprocal Root-Sum Law]\label{thm:duality}
+Let $\mu\vdash w$ ($w\ge 1$) be any partition with conjugate $\mu'=(\mu'_1,\dots,\mu'_m)$ ($m=\mu_1=\ell(\mu')$), shifted index set $K(\mu')=\{k_1<\dots<k_m\}$ ($k_j:=\mu'_{m+1-j}+j-1$), $2$-core $\delta_r$ ($c=c(r)=\binom{r+1}{2}$), and oriented $2$-quotient $(\alpha,\beta)$ ($|\alpha|=a_0$, $|\beta|=b_0$, $a_0+b_0=v=(w-c)/2$).
+\begin{enumerate}[label=(\alph*)]
+\item \textbf{Exact Wronskian Identity:} As exact polynomials in $\mathbb{Q}[u]$,
+\begin{equation}\label{eq:jt_wronskian}
+\frac{f^\mu}{w!}\,\mu_{K_w}^\mu(u)
+\;=\; \det_{1\le i,j\le m}\!\left(\frac{\He_{\mu'_i-i+j}(u)}{(\mu'_i-i+j)!}\right)
+\;=\; \frac{1}{\prod_{j=1}^m k_j!}\,\Wr\!\left(\He_{k_1},\dots,\He_{k_m}\right)(u),
+\end{equation}
+with $\He_n\equiv 0$ for $n<0$. In particular, $\mu_{K_w}^\mu(u)=H_{\mu'}(u)$ is the monic Hermite Wronskian of $\mu'$, and $\mathrm{ord}_{u=0}(\mu_{K_w}^\mu)=c(r)$.
+\item \textbf{Exact Conjugation Duality:} Under partition conjugation $\mu\mapsto\mu'$,
+\begin{equation}\label{eq:conj_duality}
+\mu_{K_w}^{\mu'}(u) \;=\; i^{-w}\,\mu_{K_w}^\mu(i u), \qquad\text{equivalently}\qquad H_\mu(y) \;=\; i^w\,H_{\mu'}(-iy),
+\end{equation}
+bijectively mapping purely imaginary roots $u_0=iy_0$ ($y_0\in\mathbb{R}\setminus\{0\}$) of $\mu_{K_w}^\mu$ to non-zero real roots $y_0$ of $H_\mu$.
+\item \textbf{Universal Reciprocal Root-Sum Law (All $r\ge 0$):} Writing $\mu_{K_w}^\mu(u)=u^{c(r)}R_\mu(u^2)$ with $R_\mu(t)=\sum_{k=0}^v (-1)^k e_k t^{v-k}$ ($e_0=1$, $e_v\neq 0$), for every $v\ge 1$ we have
+\begin{equation}\label{eq:recip_law}
+\frac{e_{v-1}}{e_v} \;=\; \sum_{j=1}^v \frac{1}{t_j} \;=\; \frac{a_0 - b_0}{2r + 1},
+\end{equation}
+and when $r=0$ ($v\ge 2$), the exact second tail ratio satisfies
+\begin{equation}\label{eq:second_tail}
+6\,\frac{e_{v-2}}{e_v} \;=\; -(a_0 - b_0)^2 + v - 4 C_1(\alpha) + 4 C_1(\beta).
+\end{equation}
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Zero-Cancellation Frobenius Trivial Monodromy, Calogero--Moser Convexity, and Real Veselov Equivalence]\label{thm:cm}
+For any partition $\mu\vdash w$, factor $\mu_{K_w}^\mu(u)=H_{\mu'}(u)=\prod_{i=1}^L(u-u_i)^{m_i}$ over distinct complex roots $u_1,\dots,u_L\in\mathbb{C}$ ($\sum_{i=1}^L m_i=w$).
+\begin{enumerate}[label=(\alph*)]
+\item \textbf{Weighted Calogero--Moser Equilibrium (Self-Contained Proof for All $d_i\ge 1$):} Every root multiplicity is a triangular number $m_i=\binom{d_i+1}{2}$ ($d_i\in\mathbb{Z}_{\ge 1}$), and trivial monodromy of the Darboux--Crum potential $V_{\mu'}(u)=\frac{u^2}{4}-2(\log H_{\mu'})''(u)=\frac{u^2}{4}+\sum_{i=1}^L\frac{2m_i}{(u-u_i)^2}$ forces $c_1(u_i)=0$ for every $d_i\ge 1$:
+\begin{equation}\label{eq:cm_eq}
+\frac{u_i}{2} \;=\; \sum_{j\neq i}\frac{4 m_j}{(u_i - u_j)^3} \qquad (1\le i\le L).
+\end{equation}
+\item \textbf{Strict Convexity Uniqueness on the Weyl Chamber:} On $\mathcal{W}_L:=\{u_1<\dots<u_L\}\subset\mathbb{R}^L$, the weighted Calogero--Moser energy
+\begin{equation}\label{eq:cm_energy}
+\mathcal{F}_m(u_1,\dots,u_L) \;:=\; \frac{1}{4}\sum_{i=1}^L m_i u_i^2 \;+\; \sum_{1\le i<j\le L}\frac{2 m_i m_j}{(u_i-u_j)^2}
+\end{equation}
+satisfies $\nabla^2\mathcal{F}_m(u)\succeq\frac{1}{2}\operatorname{diag}(m_1,\dots,m_L)\succ 0$ and $\nabla\mathcal{F}_m(u)=0\iff\eqref{eq:cm_eq}$. Hence for every prescribed multiplicity vector $m=(m_1,\dots,m_L)$, there exists \emph{at most one} real-rooted monodromy-free monic polynomial $P(u)=\prod_{i=1}^L(u-u_i)^{m_i}$.
+\item \textbf{Strict Content-Minimum Uniqueness:} Among all partitions $\mu\vdash c(r)+2v$ with $2$-core $\delta_r$ and $2$-weight $v$, $C_1(\mu)\ge C_1(\lambda_{r,v})=-v(2r+2v-1)$, with equality if and only if $\mu=\lambda_{r,v}$.
+\item \textbf{Equivalence with Real Veselov Simplicity:} If every non-zero real root of $H_{\mu'}(u)$ is simple (in particular, under Veselov's conjecture \cite{felder2012zeros} restricted to $\mathbb{R}\setminus\{0\}$), then $\mu_{K_w}^\mu(u)$ is real-rooted if and only if $\mu=\lambda_{r,v}$. Combined with \cite{eriksson2026rg3cycle}, Real Veselov Simplicity implies the entire all-$w$ large-$s$ asymptotic converse of Open Problem~8.1 for every $w\ge 1$.
+\end{enumerate}
+\end{theorem}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig1_wronskian_duality_and_conjugation_roots.png}
+\vspace{-14pt}
+\caption{\textbf{(a)} Exact conjugation duality $\mu_{K_8}^{\mu'}(u)=\mu_{K_8}^\mu(iu)$ (\texttt{C02}): for non-double $\mu=(2,1^6)$ ($r=0$), real roots of $H_{(2,1^6)}$ (red squares) rotate by $90^\circ$ into purely imaginary roots $\pm i y_0$ of $\mu_{K_8}^{(2,1^6)}$ (blue circles), whereas for double $\mu=(2^2,1^4)$ Krein--Adler forbids real roots of $H_\mu$ and forces off-axis quadruples $\pm a\pm bi$ (green diamonds). \textbf{(b)} Strict convexity of $\mathcal{F}_m(-a,0,a)$ (\texttt{C06}, Lean Theorems~9--15), uniquely minimized at $a^*=1,\sqrt{5},\sqrt{7}$ for $\He_2$, $\lambda_{2,1}$, and $\lambda_{3,1}$.}\label{fig:duality}
+\vspace{-6pt}
+\end{figure}
+
+\begin{theorem}[Unconditional All-Weight Resolution of Three Infinite Families]\label{thm:unconditional}
+Without assuming Veselov's conjecture or any unproved hypothesis, the following hold for all $w\ge 2$:
+\begin{enumerate}[label=(\alph*)]
+\item \textbf{All $2$-Column Partitions ($\mu=(2^a,1^b)$, $a\ge 1, b\ge 0$):} Every non-zero complex root of the two-function Hermite Wronskian $\Wr(\He_{k_1},\He_{k_2})(u)$ ($0\le k_1<k_2$) is simple (proving Veselov's conjecture for all $m=2$). Consequently, $\mu_{K_w}^{(2^a,1^b)}(u)$ is real-rooted if and only if $a=1$ and $b$ is odd ($\mu=\lambda_{2,v}$), and combined with \cite{eriksson2026rg3cycle}, every oriented $2$-quotient $(\mu,\nu)$ with $\mu=(2^a,1^b)$ fails universal real-rootedness for all sufficiently large $s$.
+\item \textbf{All Non-Double Empty-$2$-Core Partitions ($r(\mu)=0$, $w=2v\ge 2$):} Whenever $\mu\vdash 2v$ has $2$-core $\delta_0=\emptyset$ and is \emph{not} a double partition $(a_1,a_1,\dots,a_t,a_t)$, $\mu_{K_{2v}}^\mu(u)$ possesses at least one purely imaginary root $\pm i y_0$ ($y_0>0$), unconditionally disproving real-rootedness of $\lambda(s;\mu,\emptyset)$ for all large $s$ (eliminating a $1-O(e^{-c\sqrt{w}})$ fraction of all $r=0$ partitions).
+\item \textbf{All Balanced/Wide and Even-Part Double Partitions ($v\ge 1$):} Every partition $\mu=\lambda(r;\alpha,\beta)$ with $b_0\ge a_0$ or $C_1(\mu)\ge 0$ fails real-rootedness of $\mu_{K_w}^\mu(u)$. In particular, every even-part double partition $\mu=(2b_1,2b_1,\dots,2b_t,2b_t)$ satisfies $a_0=b_0=\sum b_i$ and $e_{v-1}=0$, failing real-rootedness in one line.
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[Complete Exact-$\mathbb{Q}$ Real-Rootedness, Simplicity, and Large-$s$ Classification for All $w\le 16$]\label{thm:w16}
+Across all $914$ partitions $\mu\vdash w$ with $1\le w\le 16$: (i) $\mu_{K_w}^\mu(u)$ has $\mathrm{ord}_{u=0}=c(r)$ and strictly simple non-zero roots in $\mathbb{C}$ ($\gcd(R_\mu,R'_\mu)=1$, zero Veselov exceptions, \texttt{C12}); (ii) $\mu_{K_w}^\mu(u)$ is real-rooted if and only if $\mu=\lambda_{r,v}$ ($34$ partitions total; zero non-staircase exceptions, \texttt{C13}); and (iii) every non-vertical partition with $r(\mu)\in\{0,1\}$ satisfies $Z_{\mathbb{R}}(\mu)=\Lambda(\mu):=\sum_{i=1}^m(-1)^{i-1}\mu'_i\le w-2$ ($666/666$ exact matches, \texttt{C15}). Combined with \cite{eriksson2026rg3cycle}, all $17{,}328$ non-staircase oriented $2$-quotients $(\mu,\nu)\neq((1^w),\emptyset)$ of total weight $1\le w\le 16$ fail real-rootedness for all sufficiently large $s$ ($17{,}244/17{,}328 = 99.52\%$ by all-$w$ theorems alone; zero unresolved, \texttt{C14}).
+\end{theorem}
+
+\section{Proof of Theorem~\ref{thm:duality} (Wronskian Duality and Reciprocal Root-Sum Law)}
+
+\begin{proof}[Proof of Theorem~\ref{thm:duality}]
+(a) Let $\mathrm{ch}:R(S_w)\xrightarrow{\sim}\Lambda_w$ be the Frobenius characteristic isomorphism sending $\chi^\mu$ to the Schur function $s_\mu(x)$ and the indicator of cycle type $\rho$ to $p_\rho(x)/z_\rho$ \cite{macdonald1995symmetric}. Summing the involution polynomial $\sum_{d=0}^{\lfloor w/2\rfloor}\frac{w!}{2^d d!(w-2d)!}\chi^\mu(2^d 1^{w-2d})u^{w-2d} = f^\mu\mu_{K_w}^\mu(u)$ over all $w\ge 0$ and $\mu\vdash w$ gives
+\[
+\sum_{w\ge 0}\frac{1}{w!}\sum_{\mu\vdash w} f^\mu\,\mu_{K_w}^\mu(u)\,s_\mu(x)
+\;=\; \sum_{d,q\ge 0} \frac{u^q p_1(x)^q}{q!}\frac{p_2(x)^d}{2^d d!}
+\;=\; \exp\!\left(u\,p_1(x) + \frac{1}{2}p_2(x)\right).
+\]
+Apply the fundamental involution $\omega:\Lambda\to\Lambda$ ($\omega(s_\mu)=s_{\mu'}$, $\omega(p_1)=p_1$, $\omega(p_2)=-p_2$):
+\[
+\sum_{w\ge 0}\frac{1}{w!}\sum_{\mu\vdash w} f^\mu\,\mu_{K_w}^\mu(u)\,s_{\mu'}(x)
+\;=\; \exp\!\left(u\,p_1(x) - \frac{1}{2}p_2(x)\right)
+\;=\; \prod_{i\ge 1}\exp\!\left(u x_i - \frac{1}{2}x_i^2\right)
+\;=\; \prod_{i\ge 1}\sum_{n\ge 0}\frac{\He_n(u)}{n!}x_i^n.
+\]
+Hence the coefficient of $s_{\mu'}(x)$ is given by the Jacobi--Trudi identity \cite{macdonald1995symmetric} evaluated at complete homogeneous specializations $h_n\mapsto \He_n(u)/n!$:
+\[
+\frac{f^\mu}{w!}\,\mu_{K_w}^\mu(u)
+\;=\; \det_{1\le i,j\le m}\!\left(\frac{\He_{\mu'_i-i+j}(u)}{(\mu'_i-i+j)!}\right) \qquad (m=\ell(\mu')=\mu_1).
+\]
+Since $\He'_n(u)=n\He_{n-1}(u)$, repeated differentiation gives $\frac{d^q}{du^q}\!\left(\frac{\He_k(u)}{k!}\right)=\frac{\He_{k-q}(u)}{(k-q)!}$ (vanishing for $q>k$). Re-indexing rows by $i\mapsto m+1-i$ (which sets $k_i:=\mu'_{m+1-i}+i-1$) and columns by $j\mapsto m+1-j$ (so $q:=m-j$ ranges from $0$ to $m-1$) multiplies the determinant by $(-1)^{\binom{m}{2}}(-1)^{\binom{m}{2}}=+1$, and transposing preserves the determinant:
+\[
+\det_{1\le i,j\le m}\!\left(\frac{\He_{\mu'_i-i+j}(u)}{(\mu'_i-i+j)!}\right)
+\;=\; \det_{1\le q,i\le m}\!\left(\frac{1}{k_i!}\frac{d^{q-1}}{du^{q-1}}\He_{k_i}(u)\right)
+\;=\; \frac{1}{\prod_{j=1}^m k_j!}\,\Wr\!\left(\He_{k_1},\dots,\He_{k_m}\right)(u),
+\]
+proving \eqref{eq:jt_wronskian} (verified directly against Murnaghan--Nakayama on all $96$ partitions of $1\le w\le 9$ with zero mismatches in \texttt{C01}). Because $\mu$ has $2$-weight $v=(w-c(r))/2$, $\chi^\mu(2^d 1^{w-2d})=0$ for all $d>v$ while $\chi^\mu(2^v 1^{c(r)})=\epsilon_2(\mu)K_\mu f^{\delta_r}\neq 0$ by the Littlewood--Farahat $2$-sign theorem \cite{james1981representation,eriksson2026rg3cycle}, proving $\mathrm{ord}_{u=0}(\mu_{K_w}^\mu)=c(r)$ (\texttt{C02}).
+
+(b) For every $0\le d\le\lfloor w/2\rfloor$, $\chi^{\mu'}(2^d 1^{w-2d})=(-1)^d\chi^\mu(2^d 1^{w-2d})$ and $f^{\mu'}=f^\mu$. Substituting $u\mapsto iu$ in $\mu_{K_w}^\mu$ multiplies the $u^{w-2d}$ term by $i^{w-2d}=i^w(-1)^d$ (Lean Theorem~26), yielding $\mu_{K_w}^{\mu'}(u)=i^{-w}\mu_{K_w}^\mu(iu)$, which proves \eqref{eq:conj_duality} (\texttt{C02}).
+
+(c) For $\mu=\lambda(r;\alpha,\beta)$ with $c=c(r)$ and $v=a_0+b_0\ge 1$, the coefficients of $u^{c+2}$ and $u^c$ in $\mu_{K_w}^\mu(u)=u^c R_\mu(u^2)$ satisfy
+\[
+e_{v-1} = (-1)^{v-1}\frac{w!}{2^{v-1}(v-1)!(c+2)!}\frac{\chi^\mu(2^{v-1},1^{c+2})}{f^\mu},
+\qquad
+e_v = (-1)^v\frac{w!}{2^v v!\,c!}\frac{\chi^\mu(2^v,1^c)}{f^\mu}.
+\]
+Dividing yields
+\[
+\frac{e_{v-1}}{e_v} \;=\; -\frac{2v}{(c+1)(c+2)}\frac{\chi^\mu(2^{v-1},1^{c+2})}{\chi^\mu(2^v,1^c)}.
+\]
+Evaluating Murnaghan--Nakayama by removing $v-1$ dominoes first leaves either $\lambda(r;(1),\emptyset)$ (vertical domino above $\delta_r$, sign $-1$, weight $a_0/v$ among all $v$-domino removals) or $\lambda(r;\emptyset,(1))$ (horizontal domino above $\delta_r$, sign $+1$, weight $b_0/v$). By the exact $2$-abacus hook formula of \cite{eriksson2026rg2quotient} at weight $1$, both weight-$1$ extensions have identical dimension ratio $f^{\lambda(r;(1),\emptyset)}/f^{\delta_r}=f^{\lambda(r;\emptyset,(1))}/f^{\delta_r}=\frac{(c+1)(c+2)}{2(2r+1)}$. Substituting gives
+\[
+\frac{\chi^\mu(2^{v-1},1^{c+2})}{\chi^\mu(2^v,1^c)}
+\;=\; \frac{(c+1)(c+2)}{2(2r+1)}\left(-\frac{a_0}{v} + \frac{b_0}{v}\right)
+\quad\Longrightarrow\quad
+\frac{e_{v-1}}{e_v} \;=\; \frac{a_0 - b_0}{2r + 1},
+\]
+proving \eqref{eq:recip_law} (verified across all $914$ partitions of $w\le 16$ in \texttt{C03}). At $r=0$ ($c=0, v\ge 2$), the same $v-2$ domino removal leaves one of the five weight-$2$ partitions $\tau\in\{(1^4),(2,1,1),(2,2),(3,1),(4)\}$ with normalized weights $f^\tau/(\epsilon_2(\tau)K_\tau)\in\{+1,-3,+1,-3,+1\}$ corresponding to vertical/horizontal box pairs in $\alpha,\beta$ and cross pairs $a_0 b_0$. Writing $p_{11}(\alpha)-3p_2(\alpha)=-\binom{a_0}{2}-2C_1(\alpha)$ and $p_2(\beta)-3p_{11}(\beta)=-\binom{b_0}{2}+2C_1(\beta)$, we obtain $3e_{v-2}/e_v = -\binom{a_0}{2}-\binom{b_0}{2}+a_0 b_0 - 2C_1(\alpha)+2C_1(\beta)$, and doubling via Lean Theorem~25 yields \eqref{eq:second_tail} (\texttt{C04}).
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig2_reciprocal_law_and_frobenius_resonance.png}
+\vspace{-14pt}
+\caption{\textbf{(a)} Universal $2$-quotient reciprocal root-sum law $e_{v-1}/e_v=(a_0-b_0)/(2r+1)$ across $r\in\{0,1,2,3\}$ ($w\le 16$, \texttt{C03}); the shaded forbidden half-plane $b_0\ge a_0$ unconditionally eliminates all balanced/wide and even-part double partitions (\texttt{C11}). \textbf{(b)} Zero-cancellation Frobenius resonance coefficient $\alpha_{d-1}+\beta_{d-1}>0$ for $d=1,\dots,8$ ($m_d=\binom{d+1}{2}$, \texttt{C05}, Lean Theorems~1--7).}\label{fig:recip_frob}
+\vspace{-6pt}
+\end{figure}
+
+\section{Proof of Theorem~\ref{thm:cm} (Frobenius Trivial Monodromy and Calogero--Moser Convexity)}
+
+\begin{proof}[Proof of Theorem~\ref{thm:cm}]
+(a) Let $\psi_k(u):=\He_k(u)e^{-u^2/4}$ solve $-\psi_k''+\frac{u^2}{4}\psi_k=(k+\frac{1}{2})\psi_k$. By multilinear algebra, $\Wr(\psi_{k_1},\dots,\psi_{k_m})(u)=e^{-m u^2/4}\Wr(\He_{k_1},\dots,\He_{k_m})(u)$. For any spectral parameter $E\in\mathbb{C}\setminus\{k_1+\frac{1}{2},\dots,k_m+\frac{1}{2}\}$, the entire harmonic-oscillator equation $-\phi''+\frac{u^2}{4}\phi=E\phi$ admits two linearly independent entire solutions $\phi_1(\cdot;E),\phi_2(\cdot;E)$. By Crum's theorem \cite{crum1955associated},
+\[
+\Phi_\ell(u;E) \;:=\; \frac{\Wr(\psi_{k_1},\dots,\psi_{k_m},\phi_\ell(\cdot;E))(u)}{\Wr(\psi_{k_1},\dots,\psi_{k_m})(u)} \qquad (\ell=1,2)
+\]
+are two linearly independent \emph{meromorphic} (single-valued on $\mathbb{C}$, free of logarithmic branch points) solutions of $-\Phi''+V_{\mu'}(u)\Phi=E\Phi$, where
+\[
+V_{\mu'}(u) \;:=\; \frac{u^2}{4} - 2\frac{d^2}{du^2}\log H_{\mu'}(u) \;=\; \frac{u^2}{4} + \sum_{i=1}^L \frac{2m_i}{(u-u_i)^2}.
+\]
+Fix any pole $u_i\in\mathbb{C}$ and set $x:=u-u_i$. Expanding $V_{\mu'}(u_i+x)-E = \frac{2m_i}{x^2} + (\tilde{c}_0-E) + c_1 x + c_2 x^2 + \dots$, the indicial equation $\rho(\rho-1)=2m_i$ must have integer roots differing by a positive integer (otherwise solutions are multi-valued around $x=0$), forcing $2m_i=d_i(d_i+1)$, i.e.\ $m_i=\binom{d_i+1}{2}$ with $d_i\in\mathbb{Z}_{\ge 1}$ (Lean Theorem~8) and roots $\rho=-d_i,\,d_i+1$ \cite{duistermaat1986differential,oblomkov1999monodromy}.
+
+Insert the Frobenius series $\Phi(x)=x^{-d}\sum_{n=0}^\infty a_n(E)x^n$ ($d:=d_i$, $a_0=1$) into $\Phi''=(V_{\mu'}-E)\Phi$. Using $(n-d)(n-d-1)-d(d+1)=n(n-2d-1)$ (Lean Theorem~1), we obtain for every $n\ge 1$:
+\begin{equation}\label{eq:frob_rec}
+n(n-2d-1)\,a_n(E) \;=\; (\tilde{c}_0 - E)\,a_{n-2}(E) + c_1\,a_{n-3}(E) + \sum_{q=2}^{n-2} c_q\,a_{n-2-q}(E),
+\end{equation}
+with $a_k\equiv 0$ for $k<0$. Thus $a_1=0$, and by induction on $r$:
+\begin{itemize}
+\item For every even $n=2r$ ($0\le r\le d$), the unique highest-$E$-degree term on the right-hand side of \eqref{eq:frob_rec} is $-E\,a_{2r-2}(E)$, and the denominator $2r(2r-2d-1)=-2r(2d+1-2r)<0$ is strictly negative (Lean Theorem~2). Hence $a_{2r}(E)=\alpha_r E^r + O(E^{r-1})$ with $\alpha_0=1$ and $\alpha_r = \frac{\alpha_{r-1}}{2r(2d+1-2r)}>0$ (Lean Theorem~4).
+\item For every odd $n=2r+1$ ($1\le r\le d-1$), every term $c_q a_{2r-1-q}$ with $q\ge 2$ has $\deg_E\le r-2$, so the exact $E^{r-1}$-term on the right-hand side is $(-E\,a_{2r-1}+c_1 a_{2r-2})|_{E^{r-1}}$. Dividing by $(2r+1)(2r-2d)=-(2r+1)(2d-2r)<0$ (Lean Theorem~3) yields $a_{2r+1}(E)=-\beta_r c_1 E^{r-1}+O(E^{r-2})$ with $\beta_0=0$ and $\beta_r=\frac{\beta_{r-1}+\alpha_{r-1}}{(2r+1)(2d-2r)}>0$ (Lean Theorem~5).
+\end{itemize}
+At the resonance index $n=2d+1$, the left-hand side of \eqref{eq:frob_rec} vanishes identically. Since $\Phi$ has no $\log x$ singularity for infinitely many $E\in\mathbb{C}$, the right-hand side must vanish identically as a polynomial in $E$. Its $E^{d-1}$ coefficient is $(\alpha_{d-1}+\beta_{d-1})\,c_1 = 0$. Because $\alpha_{d-1}>0$ and $\beta_{d-1}\ge 0$, their sum is strictly positive with zero cancellation (Lean Theorem~6), forcing $c_1=0$ (Lean Theorem~7; verified symbolically for $d=1,\dots,6$ in \texttt{C05}). Evaluating $c_1=\left.\frac{d}{du}\!\left(\frac{u^2}{4}+\sum_{j\neq i}\frac{2m_j}{(u-u_j)^2}\right)\right|_{u=u_i} = \frac{u_i}{2}-\sum_{j\neq i}\frac{4m_j}{(u_i-u_j)^3}=0$ proves \eqref{eq:cm_eq} (verified symbolically in exact $\mathbb{Q}[u]$ mod $Q(u)$ across 14 partitions in \texttt{C06}).
+
+(b) For $u\in\mathcal{W}_L=\{u_1<\dots<u_L\}$, direct differentiation of \eqref{eq:cm_energy} gives $\frac{\partial\mathcal{F}_m}{\partial u_i}=m_i\left(\frac{u_i}{2}-\sum_{j\neq i}\frac{4m_j}{(u_i-u_j)^3}\right)$, so $\nabla\mathcal{F}_m(u)=0\iff\eqref{eq:cm_eq}$. For any tangent vector $x\in\mathbb{R}^L$, the Hessian quadratic form is
+\[
+x^\top\nabla^2\mathcal{F}_m(u)\,x
+\;=\; \frac{1}{2}\sum_{i=1}^L m_i x_i^2 \;+\; \sum_{1\le i<j\le L}\frac{12\,m_i m_j\,(x_i-x_j)^2}{(u_i-u_j)^4}
+\;\ge\; \frac{1}{2}\sum_{i=1}^L m_i x_i^2 \;>\; 0 \qquad (x\neq 0),
+\]
+since $m_i>0$ and $(u_i-u_j)^4>0$ (Lean Theorems~9--12, 15). Because $\mathcal{W}_L$ is convex, $\mathcal{F}_m$ is strictly convex on $\mathcal{W}_L$, so $\langle\nabla\mathcal{F}_m(u)-\nabla\mathcal{F}_m(v),u-v\rangle>0$ whenever $u\neq v$, admitting at most one critical point (Lean Theorem~13).
+
+(c) Every staircase $\delta_r$ is self-conjugate, hence $C_1(\delta_r)=0$ (Lean Theorems~16--17). Adding $v$ vertical dominoes to column~$1$ of $\delta_r$ occupies rows $r+1,\dots,r+2v$ of column~$1$, contributing $-\sum_{t=0}^{2v-1}(r+t)=-v(2r+2v-1)$ (Lean Theorem~18). Now let $\mu\vdash c(r)+2v$ be \emph{any} partition with $2$-core $\delta_r$ (so $\delta_r\subseteq\mu$), and let $h\in\{0,\dots,2v\}$ be the number of boxes of $\mu\setminus\delta_r$ in column~$1$ (necessarily rows $r+1,\dots,r+h$, matching the first $h$ boxes of $\lambda_{r,v}\setminus\delta_r$ with contents $-r,\dots,-(r+h-1)$). Since $\mu$ is a Young diagram, every remaining box $(i,j)\in\mu\setminus\delta_r$ satisfies $j\ge 2$ and $i\le r+h$, hence has content $j-i\ge 2-(r+h)>-(r+h)\ge -(r+h+t)$ for every $0\le t<2v-h$ (Lean Theorem~19). Summing over all $2v$ boxes yields $C_1(\mu)\ge -v(2r+2v-1)$, with strict inequality whenever $h<2v$, i.e.\ whenever $\mu\neq\lambda_{r,v}$ (\texttt{C07}).
+
+(d) Suppose $\mu\vdash w$ ($2$-core $\delta_r$, $2$-weight $v$) has real-rooted $\mu_{K_w}^\mu(u)=H_{\mu'}(u)$ and all its non-zero real roots are simple. Since $H_{\mu'}(-u)=(-1)^w H_{\mu'}(u)$ and $\mathrm{ord}_{u=0}(H_{\mu'})=c(r)$, its roots in $\mathcal{W}_L$ must carry the exact multiplicity vector $m=(1^v, c(r), 1^v)$ (or $m=(1^{2v})$ when $r=0$). The known real-rooted staircase-tail polynomial $\mu_{K_w}^{\lambda_{r,v}}(u)$ \cite{eriksson2026immanant} shares the exact same multiplicity vector $m$ (its non-zero roots are simple because its $Q_{\lambda_{r,v}}$ satisfies strict interlacing via Jacobi tridiagonalization \cite{eriksson2026immanant}, and also verified in \texttt{C12}) and also satisfies \eqref{eq:cm_eq}. By part~(b), $H_{\mu'}(u)\equiv \mu_{K_w}^{\lambda_{r,v}}(u)$. Equating the $u^{w-2}$ coefficients gives $C_1(\mu)=C_1(\lambda_{r,v})$, whence $\mu=\lambda_{r,v}$ by part~(c). Combined with \cite{eriksson2026rg3cycle} (which unconditionally eliminates $b\ge 1$ and $r(\mu)\ge 2$ for all large $s$), Real Veselov Simplicity implies the complete all-$w$ large-$s$ asymptotic converse of Open Problem~8.1 for every $w\ge 1$.
+\end{proof}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{../figures/fig3_asymptotic_coverage_and_column_gap_w16.png}
+\vspace{-14pt}
+\caption{\textbf{(a)} Complete $b=0$ large-$s$ resolution across all $898$ non-staircase partitions of $2\le w\le 16$ by mechanism (\texttt{C14}): $814/898$ ($90.6\%$; and $17{,}244/17{,}328=99.52\%$ including $b\ge 1$) are resolved by general all-$w$ theorems, leaving only $84$ cases for exact-$\mathbb{Q}$ Sturm. \textbf{(b)} Exact real-root count $Z_{\mathbb{R}}(\mu_{K_w}^\mu)$ across all $914$ partitions of $1\le w\le 16$ (\texttt{C13}, \texttt{C15}): all $34$ staircase-tails lie on $Z_{\mathbb{R}}=w$, while all $666$ non-vertical $r\in\{0,1\}$ partitions satisfy $Z_{\mathbb{R}}=\Lambda(\mu)\le w-2$.}\label{fig:coverage}
+\vspace{-6pt}
+\end{figure}
+
+\section{Proofs of Theorems~\ref{thm:unconditional} and~\ref{thm:w16} (Unconditional Infinite Families and $w\le 16$ Census)}
+
+\begin{proof}[Proof of Theorem~\ref{thm:unconditional}]
+(a) Let $\mu=(2^a,1^b)$ ($a\ge 1, b\ge 0$, $w=2a+b$). Then $m=\mu_1=2$, $\mu'=(a+b,a)$, and $K(\mu')=\{k_1,k_2\}=\{a,\,a+b+1\}$ with $1\le k_1<k_2$. By Theorem~\ref{thm:duality}(a), $\mu_{K_w}^\mu(u)$ is proportional to $W(u):=\Wr(\psi_{k_1},\psi_{k_2})(u)e^{u^2/2}$. Using $-\psi_k''+\frac{u^2}{4}\psi_k=(k+\frac{1}{2})\psi_k$, the derivative of the $2$-function Wronskian is identically
+\[
+\frac{d}{du}\Wr(\psi_{k_1},\psi_{k_2})(u) \;=\; \psi_{k_1}\psi''_{k_2} - \psi''_{k_1}\psi_{k_2} \;=\; -(k_2 - k_1)\,\psi_{k_1}(u)\,\psi_{k_2}(u).
+\]
+Suppose $u_0\in\mathbb{C}\setminus\{0\}$ is a multiple root of $\Wr(\psi_{k_1},\psi_{k_2})$. Then both $\Wr(\psi_{k_1},\psi_{k_2})(u_0)=0$ and $\psi_{k_1}(u_0)\psi_{k_2}(u_0)=0$. Without loss of generality $\psi_{k_1}(u_0)=0$. Since $\He_{k_1}$ has only simple zeros (by the three-term recurrence $\He_{n+1}=u\He_n-n\He_{n-1}$, Lean Theorem~28), $\psi'_{k_1}(u_0)\neq 0$; hence $\Wr(\psi_{k_1},\psi_{k_2})(u_0)=-\psi'_{k_1}(u_0)\psi_{k_2}(u_0)=0$ forces $\psi_{k_2}(u_0)=0$ as well (at such a common root, $W'''(u_0)\neq 0$ by Lean Theorem~29). Passing to physicists' Hermite polynomials $H_n(x):=2^{n/2}\He_n(\sqrt{2}\,x)\in\mathbb{Z}[x]$, $x_0:=u_0/\sqrt{2}\neq 0$ would be a common non-zero root of $H_{k_1}(x)$ and $H_{k_2}(x)$. This is impossible for every $0\le k_1<k_2$:
+\begin{itemize}
+\item For $k_1\in\{0,1\}$, $H_0(x)=1$ and $H_1(x)=2x$ have no non-zero roots.
+\item For $2\le k_1<k_2$, write $k_j=2n_j+\epsilon_j$ ($\epsilon_j\in\{0,1\}$, $n_j\ge 1$). By Schur's irreducibility theorem \cite{schur1931affektlose}, $H_{2n}(x)$ and $H_{2n+1}(x)/x$ are both irreducible over $\mathbb{Q}$ of degree $2n$ for every $n\ge 1$. By Lean Theorem~27, either $2n_1\neq 2n_2$ (distinct irreducible degrees over $\mathbb{Q}$, hence coprime) or $(k_1,k_2)=(2n_1,2n_1+1)$ (adjacent indices, coprime by the three-term recurrence, Lean Theorem~28; verified on all $325$ pairs $0\le k_1<k_2\le 25$ in \texttt{C08}).
+\end{itemize}
+Thus every non-zero complex root of $\Wr(\He_{k_1},\He_{k_2})$ is simple! By Theorem~\ref{thm:cm}(d), $\mu_{K_w}^{(2^a,1^b)}(u)$ is real-rooted iff $(2^a,1^b)=\lambda_{r,v}$, which occurs iff $a=1$ and $b$ is odd ($\lambda_{2,(b-1)/2}$; verified up to $w=22$ in \texttt{C08}). Combined with \cite{eriksson2026rg3cycle} (Scale~2 Hurwitz for $r\in\{0,1\}$ and Scale~3 $3$-cycle RG for $r=2$), every oriented $2$-quotient $(\mu,\nu)$ with $\mu=(2^a,1^b)$ fails universal real-rootedness for all large $s$.
+
+(b) Let $\mu\vdash 2v$ ($v\ge 1$) have $2$-core $\delta_0=\emptyset$ ($r(\mu)=0$), so $H_\mu(0)\neq 0$ by Theorem~\ref{thm:duality}(a). By the Krein--Adler theorem \cite{krein1957continual,adler1994modification}, the Hermite Wronskian $H_\mu(y)$ has zero real roots on $\mathbb{R}$ if and only if $\mu$ is a double partition $(a_1,a_1,\dots,a_t,a_t)$ (verified across all $433$ empty-$2$-core partitions of $w\le 16$ with zero mismatches in \texttt{C09}). Hence whenever $\mu$ is \emph{not} a double partition, $H_\mu(y)$ has a real root $y_0\in\mathbb{R}\setminus\{0\}$. By conjugation duality \eqref{eq:conj_duality}, $u_0=iy_0\notin\mathbb{R}$ is a purely imaginary root of $\mu_{K_{2v}}^\mu(u)$, disproving real-rootedness of $\lambda(s;\mu,\emptyset)$ for all large $s$ by Hurwitz's theorem at Scale~2 \cite{eriksson2026rg2quotient}. By Hardy--Ramanujan asymptotics, the fraction of double partitions among all $r=0$ partitions is $\Theta(p(v)/p(2v))=O(e^{-c\sqrt{w}})$.
+
+(c) If $\mu_{K_w}^\mu(u)=u^{c(r)}R_\mu(u^2)$ ($v\ge 1$) is real-rooted, then all $v$ roots $t_1,\dots,t_v$ of $R_\mu(t)$ must be strictly positive real numbers, forcing both $\sum_{j=1}^v t_j = -C_1(\mu) > 0$ (hence $C_1(\mu)<0$) and $\sum_{j=1}^v t_j^{-1} = e_{v-1}/e_v = (a_0-b_0)/(2r+1) > 0$ (hence $a_0 > b_0$, Lean Theorem~23). Thus every $\mu$ with $C_1(\mu)\ge 0$ or $b_0\ge a_0$ fails real-rootedness. For any even-part double partition $\mu=(2b_1,2b_1,\dots,2b_t,2b_t)$, each pair $(2b_i,2b_i)$ contributes $b_i$ boxes to $\alpha$ and $b_i$ boxes to $\beta$, so $a_0=b_0=\sum b_i$ (Lean Theorem~24) and $e_{v-1}=0$ (\texttt{C11}), giving an immediate one-line contradiction.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:w16}]
+Using conjugation duality \eqref{eq:conj_duality}, we compute $\mu_{K_w}^\mu(u)=H_{\mu'}(u)$ via the smaller Jacobi--Trudi determinant of size $\min(\mu_1,\ell(\mu))\le\lfloor\sqrt{w}\rfloor\le 4$ across all $914$ partitions of $1\le w\le 16$ in pure exact $\mathbb{Q}$ (\texttt{verify\_immanant\_hermite\_wronskian.py}; the arithmetic totals $914$ and $34$ are checked in Lean Theorem~30). Every partition satisfies $\mathrm{ord}_{u=0}=c(r)$ (\texttt{C02}), exact reciprocal law \eqref{eq:recip_law} (\texttt{C03}), and $\gcd(R_\mu,R'_\mu)=1$ (zero non-zero multiple roots in $\mathbb{C}$, \texttt{C12}). Exact Sturm root counting certifies that precisely $34/914$ partitions are real-rooted, coinciding identically with the $34$ staircase-tails $\lambda_{r,v}$ (\texttt{C13}), while every non-vertical $r(\mu)\in\{0,1\}$ partition ($666/666$) satisfies $Z_{\mathbb{R}}(\mu)=\Lambda(\mu)\le w-2$ (Lean Theorems~21--22, \texttt{C15}). Combining with \cite{eriksson2026rg3cycle} (Theorems~2 and~3) resolves all $17{,}328$ non-staircase oriented $2$-quotients $(\mu,\nu)\neq((1^w),\emptyset)$ of weight $1\le w\le 16$ for all large $s$ ($16{,}430$ by $b\ge 1$ Rouch\'e, $232$ by $r\ge 2$ $3$-cycle RG, $48$ by $2$-column Schur, $534$ by Krein--Adler / $b_0\ge a_0$ / $C_1\ge 0$, and $84$ remaining $r\in\{0,1\}$ cases by exact Sturm; $0$ unresolved, \texttt{C14}).
+\end{proof}
+
+\section{Verification Architecture, Scope Separation, and Open Problems}
+
+\textbf{Honest Scope Separation.} We separate three verification layers explicitly: (1)~\emph{Unconditionally proved in full generality} (Theorems~\ref{thm:duality}, \ref{thm:cm}(a)--(c), and~\ref{thm:unconditional}): exact Immanant--Hermite Wronskian duality \eqref{eq:jt_wronskian}, conjugation duality \eqref{eq:conj_duality}, universal reciprocal root-sum law \eqref{eq:recip_law} for all $r\ge 0$, zero-cancellation Frobenius trivial monodromy \eqref{eq:cm_eq} for all $d_i\ge 1$, strict convexity of $\mathcal{F}_m$, strict content-minimum uniqueness of $\lambda_{r,v}$, Veselov's conjecture and complete classification for all $2$-column partitions ($m=2$, all $w\ge 2$), complete elimination of all non-double $r=0$ partitions via Krein--Adler, and complete elimination of all $b_0\ge a_0$ / $C_1\ge 0$ / even-part double partitions; (2)~\emph{Conditional equivalence} (Theorem~\ref{thm:cm}(d)): the entire all-$w$ large-$s$ converse of Open Problem~8.1 follows from Real Veselov Simplicity; (3)~\emph{Mechanized in Lean 4.36.0 and certified in exact $\mathbb{Q}$}: \texttt{lean/ImmanantHermiteWronskian.lean} compiles cleanly with \texttt{-DwarningAsError=true} (\texttt{0 sorry}, \texttt{0 Classical.choice}, \texttt{0 grind}, $30$ theorems audited via \texttt{\#print axioms}), while \texttt{verify\_immanant\_hermite\_wronskian.py} (AST-audited zero-float pure stdlib, \texttt{C01}--\texttt{C16}, SHA-256 manifest) and $79$ adversarial \texttt{pytest} checks certify all $914$ partitions of $w\le 16$ and all $17{,}328$ non-staircase oriented $2$-quotients.
+
+\newpage
+\textbf{Three Open Problems for the Research Cluster.}
+\begin{enumerate}[label=\textbf{Open Problem \arabic*.},align=left,leftmargin=*]
+\item \emph{Unconditional elimination of odd-part double partitions ($m\ge 3$, $r\in\{0,1\}$):} Prove without assuming Veselov's conjecture that for every double partition $\mu=(a_1,a_1,\dots,a_t,a_t)$ with $a_1\ge 3$ and $a_0>b_0$ (and its $r=1$ half-line Laguerre Krein--Adler analogues, \texttt{C10}), the Hermite Wronskian $H_{\mu'}(u)$ has a non-real root (equivalently, extend the García-Ferrero--G\'omez-Ullate oscillation bound \cite{garcia2015oscillation} to total real-zero multiplicity $Z_{\mathbb{R}}(\mu)\le\Lambda(\mu)\le w-2$).
+\item \emph{Real Veselov Simplicity for $m\ge 3$:} Extend our Schur-irreducibility proof of Veselov's conjecture from $m=2$ (Theorem~\ref{thm:unconditional}(a)) to $m\ge 3$ on $\mathbb{R}\setminus\{0\}$ (or prove directly that no symmetric real critical point of $\mathcal{F}_m$ with $m_{i_0}\ge 3$ at $u_{i_0}>0$ can satisfy all higher trivial-monodromy conditions $c_1=c_3=\dots=c_{2d-1}=0$ simultaneously).
+\item \emph{Finite-$s$ bridge to the Painlev\'e~IV / Calogero--Moser locus:} Investigate whether the exact finite-$s$ polynomial $Q_{\lambda(s;\mu,\nu)}(z)$ obeys a discrete Krawchouk--Calogero--Moser deformation of \eqref{eq:cm_eq}, and resolve the minimal remaining finite-$s$ open frontier $n=24$ ($s=4,w=7$) and $n=25$ ($s=5,w=5$) of Open Problem~8.1.
+\end{enumerate}
+
+\bibliographystyle{plain}
+\bibliography{references}
+
+\end{document}

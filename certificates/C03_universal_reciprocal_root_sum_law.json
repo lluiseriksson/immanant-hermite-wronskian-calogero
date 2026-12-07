@@ -1,0 +1,7 @@
+{
+  "certificate": "C03_universal_reciprocal_root_sum_law",
+  "verified": true,
+  "partitions_v_ge_1_checked": 909,
+  "max_2core_r_covered": 5,
+  "mismatches": 0
+}

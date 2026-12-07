@@ -1,0 +1,7 @@
+{
+  "certificate": "C11_balanced_and_even_double_obstruction",
+  "verified": true,
+  "w2_to_16_killed_by_b0_ge_a0_or_C1_ge_0": 635,
+  "even_double_partitions_checked_w4_to_20": 18,
+  "even_double_e_vm1_nonzero_violations": 0
+}

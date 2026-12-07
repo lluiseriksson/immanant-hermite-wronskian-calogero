@@ -1,0 +1,189 @@
+{
+  "certificate": "C06_calogero_moser_equilibrium_exact",
+  "verified": true,
+  "exact_symbolic_cases": [
+    {
+      "name": "He_2",
+      "mu": [
+        1,
+        1
+      ],
+      "c_origin": 0,
+      "deg_Q": 2,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "He_3",
+      "mu": [
+        1,
+        1,
+        1
+      ],
+      "c_origin": 1,
+      "deg_Q": 2,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "He_4",
+      "mu": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 0,
+      "deg_Q": 4,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "He_5",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 1,
+      "deg_Q": 4,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "He_6",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 0,
+      "deg_Q": 6,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "He_7",
+      "mu": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 1,
+      "deg_Q": 6,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "lambda_{2,1}",
+      "mu": [
+        2,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 3,
+      "deg_Q": 2,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "lambda_{2,2}",
+      "mu": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 3,
+      "deg_Q": 4,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "lambda_{2,3}",
+      "mu": [
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 3,
+      "deg_Q": 6,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "lambda_{3,1}",
+      "mu": [
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 6,
+      "deg_Q": 2,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "lambda_{3,2}",
+      "mu": [
+        3,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 6,
+      "deg_Q": 4,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "lambda_{4,1}",
+      "mu": [
+        4,
+        3,
+        2,
+        1,
+        1,
+        1
+      ],
+      "c_origin": 10,
+      "deg_Q": 2,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "nonreal (2,2,1,1)",
+      "mu": [
+        2,
+        2,
+        1,
+        1
+      ],
+      "c_origin": 0,
+      "deg_Q": 6,
+      "cm_residual_mod_Q_zero": true
+    },
+    {
+      "name": "nonreal (3,3,1,1)",
+      "mu": [
+        3,
+        3,
+        1,
+        1
+      ],
+      "c_origin": 0,
+      "deg_Q": 8,
+      "cm_residual_mod_Q_zero": true
+    }
+  ]
+}

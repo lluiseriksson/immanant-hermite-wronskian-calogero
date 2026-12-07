@@ -1,0 +1,8 @@
+{
+  "certificate": "C09_krein_adler_non_double_r0",
+  "verified": true,
+  "r0_partitions_checked_w2_to_16": 433,
+  "double_partitions": 66,
+  "non_double_killed_purely_imaginary": 367,
+  "krein_adler_mismatches": 0
+}

@@ -1,0 +1,89 @@
+{
+  "certificate": "C13_complete_real_rooted_census_w1_to_16",
+  "verified": true,
+  "total_partitions": 914,
+  "total_real_rooted": 34,
+  "non_staircase_exceptions": 0,
+  "per_weight": [
+    {
+      "w": 1,
+      "partitions": 1,
+      "real_rooted_staircase_tails": 1
+    },
+    {
+      "w": 2,
+      "partitions": 2,
+      "real_rooted_staircase_tails": 1
+    },
+    {
+      "w": 3,
+      "partitions": 3,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 4,
+      "partitions": 5,
+      "real_rooted_staircase_tails": 1
+    },
+    {
+      "w": 5,
+      "partitions": 7,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 6,
+      "partitions": 11,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 7,
+      "partitions": 15,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 8,
+      "partitions": 22,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 9,
+      "partitions": 30,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 10,
+      "partitions": 42,
+      "real_rooted_staircase_tails": 3
+    },
+    {
+      "w": 11,
+      "partitions": 56,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 12,
+      "partitions": 77,
+      "real_rooted_staircase_tails": 3
+    },
+    {
+      "w": 13,
+      "partitions": 101,
+      "real_rooted_staircase_tails": 2
+    },
+    {
+      "w": 14,
+      "partitions": 135,
+      "real_rooted_staircase_tails": 3
+    },
+    {
+      "w": 15,
+      "partitions": 176,
+      "real_rooted_staircase_tails": 3
+    },
+    {
+      "w": 16,
+      "partitions": 231,
+      "real_rooted_staircase_tails": 3
+    }
+  ]
+}

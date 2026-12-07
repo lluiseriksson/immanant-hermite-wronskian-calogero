@@ -1,0 +1,7 @@
+{
+  "certificate": "C01_immanant_hermite_wronskian_duality",
+  "verified": true,
+  "partitions_checked_w1_to_9": 96,
+  "jacobi_trudi_exact_mismatches": 0,
+  "wronskian_exact_mismatches": 0
+}

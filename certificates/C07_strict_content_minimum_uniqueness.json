@@ -1,0 +1,7 @@
+{
+  "certificate": "C07_strict_content_minimum_uniqueness",
+  "verified": true,
+  "partitions_checked_w1_to_16": 914,
+  "staircase_formula_mismatches": 0,
+  "strict_minimum_violations": 0
+}

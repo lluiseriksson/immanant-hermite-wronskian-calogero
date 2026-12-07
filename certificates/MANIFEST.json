@@ -1,0 +1,87 @@
+{
+  "suite": "immanant-hermite-wronskian-calogero",
+  "total_certificates": 16,
+  "all_verified": true,
+  "entries": [
+    {
+      "file": "C01_immanant_hermite_wronskian_duality.json",
+      "sha256": "41a0a9fa5006ae559cd4ad3dd07a631f2692e32392d71024ad06262ab893e3da",
+      "verified": true
+    },
+    {
+      "file": "C02_conjugation_duality_and_origin_mult.json",
+      "sha256": "12e40e12fa0c44267a3d2f77487c745d7a343c91fc7e44930d3507e132a95a81",
+      "verified": true
+    },
+    {
+      "file": "C03_universal_reciprocal_root_sum_law.json",
+      "sha256": "b8ee457fbbcc109aae0ecf6c23bb8b9721062668c64eb154094f87398ef82170",
+      "verified": true
+    },
+    {
+      "file": "C04_second_tail_ratio_r0_law.json",
+      "sha256": "13b8f3526db3b2ea48c6ee2dc978a5c38527a300a30d69e81bb94cbeac827ffd",
+      "verified": true
+    },
+    {
+      "file": "C05_frobenius_zero_cancellation_monodromy.json",
+      "sha256": "431fa7b77ed0e49dc14ce359b22feee4aab159dad409d9edd93186039e1bb031",
+      "verified": true
+    },
+    {
+      "file": "C06_calogero_moser_equilibrium_exact.json",
+      "sha256": "838ea999bbfdf886aa09da6be279f60f392a2b58bad0a7df6eed919ab7ef716e",
+      "verified": true
+    },
+    {
+      "file": "C07_strict_content_minimum_uniqueness.json",
+      "sha256": "0569b62d6144787a053085e5d84031cbc4e9ea44785ef016d1f5db78db6a77e1",
+      "verified": true
+    },
+    {
+      "file": "C08_schur_coprimality_two_column_veselov.json",
+      "sha256": "fb32a49e8d65f2825e17b2c1715ea309f574bc30ed38d53004f915400730b59b",
+      "verified": true
+    },
+    {
+      "file": "C09_krein_adler_non_double_r0.json",
+      "sha256": "4733f6dd5a2dd06fff7da381ded6d48603a78413b5b2037d58423a92952cbffe",
+      "verified": true
+    },
+    {
+      "file": "C10_krein_adler_r1_half_line.json",
+      "sha256": "b5ab27ebab3f9db07c5a7bfe98cf7f64e9ebd3169729d88c8c4546ae587bfdbb",
+      "verified": true
+    },
+    {
+      "file": "C11_balanced_and_even_double_obstruction.json",
+      "sha256": "f511ecc273cd8c1f8ce5006b17d8a7a96f484a313c50100b02557b34b472fcaf",
+      "verified": true
+    },
+    {
+      "file": "C12_veselov_simplicity_census_w1_to_16.json",
+      "sha256": "e351ec3de7f3c5a04ec8f3fb7602e1ec8e37b9f2b28637e125593a436a6cb7b4",
+      "verified": true
+    },
+    {
+      "file": "C13_complete_real_rooted_census_w1_to_16.json",
+      "sha256": "b87c966e1a97394f67b0304a46d82dd965d5ab9df80b39eed9c0aa7611850c56",
+      "verified": true
+    },
+    {
+      "file": "C14_complete_asymptotic_coverage_w1_to_16.json",
+      "sha256": "761bea5dae278a0e87fd8a5418709a53d39a1092bca95011b65e31f2a2c5c719",
+      "verified": true
+    },
+    {
+      "file": "C15_alternating_column_gap_and_real_count.json",
+      "sha256": "6b8929c173ea0d8c09db8add321957088b78bf9ab96893f9cd4762d925866f04",
+      "verified": true
+    },
+    {
+      "file": "C16_ast_zero_float_audit.json",
+      "sha256": "81917e76591e0ecdd00aa7f0a76fc038877a4c46e72b9dddc28bea988486d082",
+      "verified": true
+    }
+  ]
+}
